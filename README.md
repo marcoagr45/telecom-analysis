@@ -11,7 +11,7 @@ El proyecto contenía tres dataset, el primer dataset ´plans.csv´ incluye 2 pl
 
 ## 📘 Cómo reproducir el análisis
 
-1. Abre 'notebooks/telecom_analysis.ipynb´ o da click al siguiente enlace: 
+1. Abre 'notebooks/telecom_analysis.ipynb´ o da click al siguiente enlace: https://github.com/marcoagr45/telecom-analysis
 2. Ejecuta las celdas en orden
 3. El notebook carga automáticamente el dataset desde ´/data/´ o desde un enlace público (según corresponda)
 
